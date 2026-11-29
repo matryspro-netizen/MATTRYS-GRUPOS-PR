@@ -1,0 +1,22 @@
+{
+  "name": "mattrys-grupos-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma de grupos com perfis, cadastro e aprovação administrativa.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "argon2": "^0.41.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "ravendb": "^6.0.0"
+  }
+}
